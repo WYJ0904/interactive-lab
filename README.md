@@ -4,7 +4,7 @@
 
 Eleven standalone browser experiments in perception, physics, traffic and simulation.
 
-[官网](https://www.thewyj.uk/) · [GitHub](https://github.com/WYJ0904/interactive-lab) · [MIT](LICENSE) · [第三方致谢](THIRD_PARTY_NOTICES.md)
+[互动实验室](https://lab.thewyj.uk/) · [官网](https://thewyj.uk/) · [GitHub](https://github.com/WYJ0904/interactive-lab) · [MIT](LICENSE) · [第三方致谢](THIRD_PARTY_NOTICES.md)
 
 ## 使用与验证
 
