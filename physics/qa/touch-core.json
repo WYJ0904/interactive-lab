@@ -1,0 +1,172 @@
+{
+  "steps": [
+    {
+      "id": "enter",
+      "name": "点按作品入口进入详情",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.83968
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "id": "cradle",
+      "name": "切换为牛顿摆",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.39744,
+        "y": 0.22275
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "disappear": "dominos.png"
+      }
+    },
+    {
+      "id": "chain",
+      "name": "重新布置骨牌",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.18974,
+        "y": 0.22275
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "dominos.png"
+      }
+    },
+    {
+      "id": "release",
+      "name": "释放摆球触发联动",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.23077,
+        "y": 0.86137
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.10256410256410256,
+          "y": 0.8353080568720379,
+          "width": 0.2512820512820513,
+          "height": 0.04976303317535545,
+          "min_fraction": 0.1
+        }
+      }
+    },
+    {
+      "id": "pause",
+      "name": "暂停实验",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.23077,
+        "y": 0.86137
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.10256410256410256,
+          "y": 0.8353080568720379,
+          "width": 0.2512820512820513,
+          "height": 0.04976303317535545,
+          "min_fraction": 0.1
+        }
+      }
+    },
+    {
+      "id": "settings",
+      "name": "展开物理参数",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.81538,
+        "y": 0.16351
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.14615384615384616,
+          "y": 0.5450236966824644,
+          "width": 0.6794871794871795,
+          "height": 0.15876777251184834,
+          "min_fraction": 0.16
+        }
+      }
+    },
+    {
+      "id": "gravity",
+      "name": "调节重力",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.48718,
+        "y": 0.56635
+      },
+      "gesture": {
+        "type": "drag",
+        "duration_ms": 620,
+        "dx": 57,
+        "dy": 0
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.4641025641025641,
+          "y": 0.5485781990521327,
+          "width": 0.2,
+          "height": 0.035545023696682464,
+          "min_fraction": 0.042
+        }
+      }
+    },
+    {
+      "id": "hide",
+      "name": "收起参数",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.81538,
+        "y": 0.16351
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.14615384615384616,
+          "y": 0.5450236966824644,
+          "width": 0.6794871794871795,
+          "height": 0.15876777251184834,
+          "min_fraction": 0.16
+        }
+      }
+    },
+    {
+      "id": "reenter",
+      "name": "返回后再次进入详情",
+      "scene": "feed-return",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.83968
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}

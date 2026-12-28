@@ -1,0 +1,169 @@
+{
+  "steps": [
+    {
+      "id": "enter",
+      "name": "点按作品入口进入详情",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.83968
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "id": "pause",
+      "name": "暂停当前种群",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.13846,
+        "y": 0.63626
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.07692307692307693,
+          "y": 0.6090047393364929,
+          "width": 0.12307692307692308,
+          "height": 0.05687203791469194,
+          "min_fraction": 0.05
+        }
+      }
+    },
+    {
+      "id": "mutate",
+      "name": "打开环境参数",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.82308,
+        "y": 0.63626
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "disappear": "history.png"
+      }
+    },
+    {
+      "id": "default",
+      "name": "返回种群趋势",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.82308,
+        "y": 0.63626
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "history.png"
+      }
+    },
+    {
+      "id": "edit",
+      "name": "展开种子编辑",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.67692,
+        "y": 0.15995
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.11282051282051282,
+          "y": 0.34360189573459715,
+          "width": 0.7692307692307693,
+          "height": 0.3684834123222749,
+          "min_fraction": 0.23
+        }
+      }
+    },
+    {
+      "id": "digit",
+      "name": "调整随机种子首位",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.22564,
+        "y": 0.46919
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.16923076923076924,
+          "y": 0.5,
+          "width": 0.11282051282051282,
+          "height": 0.0485781990521327,
+          "min_fraction": 0.045
+        }
+      }
+    },
+    {
+      "id": "restart",
+      "name": "按新种子重建",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.66667,
+        "y": 0.641
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.11282051282051282,
+          "y": 0.34360189573459715,
+          "width": 0.7692307692307693,
+          "height": 0.3684834123222749,
+          "min_fraction": 0.23
+        }
+      }
+    },
+    {
+      "id": "ten",
+      "name": "切到十倍速",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.63846,
+        "y": 0.63626
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.5820512820512821,
+          "y": 0.6137440758293838,
+          "width": 0.1076923076923077,
+          "height": 0.045023696682464455,
+          "min_fraction": 0.09
+        }
+      }
+    },
+    {
+      "id": "reenter",
+      "name": "返回后再次进入详情",
+      "scene": "feed-return",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.83968
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "steps": [
+    {
+      "id": "initial-interaction",
+      "name": "点按切换绿灯配时",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.49
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.426,
+          "y": 0.222,
+          "width": 0.148,
+          "height": 0.055,
+          "min_fraction": 0.024
+        }
+      }
+    },
+    {
+      "id": "open",
+      "name": "进入整页",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "id": "signal",
+      "name": "检查中心灯的配时",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.503
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "traffic-panel.png",
+        "region_change": {
+          "x": 0.424,
+          "y": 0.373,
+          "width": 0.156,
+          "height": 0.22,
+          "min_fraction": 0.21
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "缩短横向绿灯",
+      "scene": "detail",
+      "gesture": {
+        "type": "tap"
+      },
+      "canvas_point": {
+        "x": 0.268,
+        "y": 0.446
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.38620689655172413,
+          "y": 0.4410828025477707,
+          "width": 0.18275862068965518,
+          "height": 0.009554140127388535,
+          "min_fraction": 0.27
+        }
+      }
+    },
+    {
+      "id": "confirm-panel",
+      "name": "确认灯时",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.662
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "disappear": "traffic-panel.png"
+      }
+    },
+    {
+      "id": "reopen",
+      "name": "返回推荐流后再次进入整页",
+      "scene": "feed-return",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}

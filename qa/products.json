@@ -1,0 +1,56 @@
+[
+  {
+    "id": "01-reaction",
+    "name": "反应极限",
+    "en": "Reflex",
+    "bg": "#101014",
+    "accent": "#d1fe3a",
+    "ink": "#0b1011",
+    "cta": "进入挑战"
+  },
+  {
+    "id": "02-illusions",
+    "name": "眼睛在骗你",
+    "en": "Optical Illusions",
+    "bg": "#f4f1ea",
+    "accent": "#5540fb",
+    "ink": "#ffffff",
+    "cta": "挑战全关"
+  },
+  {
+    "id": "03-archives",
+    "name": "60 秒档案",
+    "en": "60 Second Files",
+    "bg": "#000000",
+    "accent": "#da291c",
+    "ink": "#ffffff",
+    "cta": "进入调查"
+  },
+  {
+    "id": "04-physics",
+    "name": "Physics Lab · 物理实验室",
+    "en": "Physics Lab",
+    "bg": "#f5f1e7",
+    "accent": "#ef5839",
+    "ink": "#ffffff",
+    "cta": "进入实验室"
+  },
+  {
+    "id": "05-evolab",
+    "name": "EvoLab · 数字生命",
+    "en": "EvoLab",
+    "bg": "#021914",
+    "accent": "#aff18f",
+    "ink": "#092617",
+    "cta": "探索生态"
+  },
+  {
+    "id": "06-fractal",
+    "name": "Fractal Universe · 分形宇宙",
+    "en": "Fractal Universe",
+    "bg": "#050a15",
+    "accent": "#8cf3de",
+    "ink": "#091c26",
+    "cta": "自由探索"
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "steps": [
+    {
+      "id": "initial-interaction",
+      "name": "点按触发真实物理装置",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.41,
+        "y": 0.45
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.426,
+          "y": 0.222,
+          "width": 0.148,
+          "height": 0.055,
+          "min_fraction": 0.024
+        }
+      }
+    },
+    {
+      "id": "open",
+      "name": "进入整页",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "id": "store",
+      "name": "查看存档槽位",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.77,
+        "y": 0.16
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "chain-panel.png",
+        "region_change": {
+          "x": 0.424,
+          "y": 0.373,
+          "width": 0.156,
+          "height": 0.22,
+          "min_fraction": 0.21
+        }
+      }
+    },
+    {
+      "id": "confirm-panel",
+      "name": "关闭本机存档",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.849,
+        "y": 0.311
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "disappear": "chain-panel.png"
+      }
+    },
+    {
+      "id": "reset",
+      "name": "复位并恢复零件栏",
+      "scene": "detail",
+      "gesture": {
+        "type": "tap"
+      },
+      "canvas_point": {
+        "x": 0.721,
+        "y": 0.878
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.12413793103448276,
+          "y": 0.7754777070063694,
+          "width": 0.06896551724137931,
+          "height": 0.028662420382165606,
+          "min_fraction": 0.51
+        }
+      }
+    },
+    {
+      "id": "reopen",
+      "name": "返回推荐流后再次进入整页",
+      "scene": "feed-return",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}

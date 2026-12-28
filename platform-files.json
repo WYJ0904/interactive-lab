@@ -1,0 +1,76 @@
+{
+  ".dy/dy.d.ts": {
+    "sha256": "8440627effb66742aff2f3c817193a9837312989d17d169cca5f98631063b24b",
+    "to": [
+      "reaction/mobile",
+      "illusions/mobile",
+      "archives/mobile",
+      "physics/mobile",
+      "evolab/mobile",
+      "fractal/mobile",
+      "traffic-lab/douyin-mobile",
+      "chain-lab/douyin-mobile",
+      "timefall/douyin-mobile",
+      "ant-colony/douyin-mobile",
+      "cosmic-frontier/douyin-mobile"
+    ]
+  },
+  "douyin-interact-bridge-sdk.js": {
+    "sha256": "4df1d1d96708a069f57de1859e65ae2edf246e578d80f8c83714c85d659e17b2",
+    "to": [
+      "reaction/mobile",
+      "illusions/mobile",
+      "archives/mobile",
+      "physics/mobile",
+      "evolab/mobile",
+      "fractal/mobile",
+      "traffic-lab/douyin-mobile",
+      "chain-lab/douyin-mobile",
+      "timefall/douyin-mobile",
+      "ant-colony/douyin-mobile",
+      "cosmic-frontier/douyin-mobile"
+    ]
+  },
+  "pointer-coordinates.js": {
+    "sha256": "217caa3f2e18ff97fb9c40046ffe0ece6570a92d02b4bdb621eb2abb9ea7e310",
+    "to": [
+      "reaction/mobile",
+      "illusions/mobile",
+      "archives/mobile",
+      "physics/mobile",
+      "evolab/mobile",
+      "fractal/mobile",
+      "traffic-lab/douyin-mobile",
+      "traffic-lab/douyin-pc",
+      "chain-lab/douyin-mobile",
+      "chain-lab/douyin-pc",
+      "timefall/douyin-mobile",
+      "timefall/douyin-pc",
+      "ant-colony/douyin-mobile",
+      "ant-colony/douyin-pc",
+      "cosmic-frontier/douyin-mobile",
+      "cosmic-frontier/douyin-pc"
+    ]
+  },
+  "safe-layout.js": {
+    "sha256": "e770494935ba3c998481fc2dabda375ece7bc5b6851ef77a9c7513138fcaf2b5",
+    "to": [
+      "reaction/mobile",
+      "illusions/mobile",
+      "archives/mobile",
+      "physics/mobile",
+      "evolab/mobile",
+      "fractal/mobile",
+      "traffic-lab/douyin-mobile",
+      "traffic-lab/douyin-pc",
+      "chain-lab/douyin-mobile",
+      "chain-lab/douyin-pc",
+      "timefall/douyin-mobile",
+      "timefall/douyin-pc",
+      "ant-colony/douyin-mobile",
+      "ant-colony/douyin-pc",
+      "cosmic-frontier/douyin-mobile",
+      "cosmic-frontier/douyin-pc"
+    ]
+  }
+}

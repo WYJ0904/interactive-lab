@@ -1,0 +1,244 @@
+{
+  "steps": [
+    {
+      "id": "enter",
+      "name": "点按作品入口进入详情",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.83968
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "id": "sensor",
+      "name": "取柜底感应",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.48462,
+        "y": 0.46801
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.10256410256410256,
+          "y": 0.6943127962085308,
+          "width": 0.6897435897435897,
+          "height": 0.08412322274881516,
+          "min_fraction": 0.014
+        }
+      }
+    },
+    {
+      "id": "cctv",
+      "name": "取得监控照片",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.16923,
+        "y": 0.3436
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.10256410256410256,
+          "y": 0.6943127962085308,
+          "width": 0.6897435897435897,
+          "height": 0.08412322274881516,
+          "min_fraction": 0.014
+        }
+      }
+    },
+    {
+      "id": "door",
+      "name": "查看门禁时段",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.80256,
+        "y": 0.41706
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.10256410256410256,
+          "y": 0.6943127962085308,
+          "width": 0.6897435897435897,
+          "height": 0.08412322274881516,
+          "min_fraction": 0.014
+        }
+      }
+    },
+    {
+      "id": "shift",
+      "name": "读交接簿并集齐四件证物",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.22051,
+        "y": 0.55687
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.13333333333333333,
+          "y": 0.8483412322274881,
+          "width": 0.7282051282051282,
+          "height": 0.04383886255924171,
+          "min_fraction": 0.45
+        }
+      }
+    },
+    {
+      "id": "timeline",
+      "name": "用时间线替换展柜区域",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.87441
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.18717948717948718,
+          "y": 0.36018957345971564,
+          "width": 0.6153846153846154,
+          "height": 0.17180094786729858,
+          "min_fraction": 0.53
+        }
+      }
+    },
+    {
+      "id": "time-0",
+      "name": "点选第 1 个时间",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.65403
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.09487179487179487,
+          "y": 0.6362559241706162,
+          "width": 0.07692307692307693,
+          "height": 0.035545023696682464,
+          "min_fraction": 0.088
+        }
+      }
+    },
+    {
+      "id": "time-3",
+      "name": "点选第 2 个时间",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.53436
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.09487179487179487,
+          "y": 0.5165876777251185,
+          "width": 0.07692307692307693,
+          "height": 0.035545023696682464,
+          "min_fraction": 0.088
+        }
+      }
+    },
+    {
+      "id": "time-2",
+      "name": "点选第 3 个时间",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.7737
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.09487179487179487,
+          "y": 0.7559241706161137,
+          "width": 0.07692307692307693,
+          "height": 0.035545023696682464,
+          "min_fraction": 0.088
+        }
+      }
+    },
+    {
+      "id": "time-1",
+      "name": "点选第 4 个时间",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.41469
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.09487179487179487,
+          "y": 0.39691943127962087,
+          "width": 0.07692307692307693,
+          "height": 0.035545023696682464,
+          "min_fraction": 0.088
+        }
+      }
+    },
+    {
+      "id": "people",
+      "name": "核对证词",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.57949,
+        "y": 0.87085
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.09743589743589744,
+          "y": 0.35308056872037913,
+          "width": 0.8051282051282052,
+          "height": 0.41706161137440756,
+          "min_fraction": 0.08
+        }
+      }
+    },
+    {
+      "id": "reenter",
+      "name": "返回后再次进入详情",
+      "scene": "feed-return",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.83968
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}

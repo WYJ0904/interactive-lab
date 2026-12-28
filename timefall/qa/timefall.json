@@ -1,0 +1,113 @@
+{
+  "steps": [
+    {
+      "id": "initial-interaction",
+      "name": "点按引导旅人前往晶石",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.524
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.426,
+          "y": 0.222,
+          "width": 0.148,
+          "height": 0.055,
+          "min_fraction": 0.024
+        }
+      }
+    },
+    {
+      "id": "open",
+      "name": "进入整页",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "id": "atlas",
+      "name": "打开时序图",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.129,
+        "y": 0.175
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "timefall-panel.png",
+        "region_change": {
+          "x": 0.424,
+          "y": 0.373,
+          "width": 0.156,
+          "height": 0.22,
+          "min_fraction": 0.21
+        }
+      }
+    },
+    {
+      "id": "confirm-panel",
+      "name": "选择第三关",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.463
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "disappear": "timefall-panel.png"
+      }
+    },
+    {
+      "id": "stop",
+      "name": "停住环境时间",
+      "scene": "detail",
+      "gesture": {
+        "type": "tap"
+      },
+      "canvas_point": {
+        "x": 0.397,
+        "y": 0.807
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.3586206896551724,
+          "y": 0.7929936305732485,
+          "width": 0.07241379310344828,
+          "height": 0.03343949044585987,
+          "min_fraction": 0.46
+        }
+      }
+    },
+    {
+      "id": "reopen",
+      "name": "返回推荐流后再次进入整页",
+      "scene": "feed-return",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}

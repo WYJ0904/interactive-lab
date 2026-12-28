@@ -1,0 +1,97 @@
+{
+  "steps": [
+    {
+      "id": "open-detail",
+      "name": "打开完整体验",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "name": "进入星球近观",
+      "id": "zoom",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.46800947867298576
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.14358974358974358,
+          "y": 0.8092417061611374,
+          "width": 0.25384615384615383,
+          "height": 0.026066350710900472,
+          "min_fraction": 0.54
+        }
+      }
+    },
+    {
+      "name": "退出近观",
+      "id": "out",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.8613744075829384
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.14358974358974358,
+          "y": 0.8092417061611374,
+          "width": 0.25384615384615383,
+          "height": 0.026066350710900472,
+          "min_fraction": 0.54
+        }
+      }
+    },
+    {
+      "name": "查看云澜观测报告",
+      "id": "planet",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.7,
+        "y": 0.8258293838862559
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.27692307692307694,
+          "y": 0.3803317535545024,
+          "width": 0.38974358974358975,
+          "height": 0.2890995260663507,
+          "min_fraction": 0.56
+        }
+      }
+    },
+    {
+      "id": "return-detail",
+      "name": "再次进入详情",
+      "scene": "feed-return",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}

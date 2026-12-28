@@ -15,3 +15,14 @@ screenshots/
 *.db
 *.sqlite*
 .DS_Store
+
+!chain-lab/web/package/dist/
+!chain-lab/web/package/dist/planck.js
+**/.dy/
+**/douyin-interact-bridge-sdk.js
+**/safe-layout.js
+**/pointer-coordinates.js
+**/node_modules/
+qa/evidence/
+qa/results/
+**/cover/rendered/

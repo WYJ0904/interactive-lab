@@ -1,0 +1,7 @@
+{
+  "projectname": "EvoLab · 数字生命",
+  "compileType": "game",
+  "setting": {
+    "es6": true
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "steps": [
+    {
+      "id": "enter",
+      "name": "点按作品入口进入详情",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.83968
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "id": "choose",
+      "name": "先选一样大",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.80687
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "disappear": "choices.png"
+      }
+    },
+    {
+      "id": "reveal",
+      "name": "把验证滑杆拖到右端",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.15128,
+        "y": 0.84953
+      },
+      "gesture": {
+        "type": "drag",
+        "duration_ms": 760,
+        "dx": 272,
+        "dy": 0
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.395,
+          "y": 0.351,
+          "width": 0.21666666666666667,
+          "height": 0.256,
+          "min_fraction": 0.14
+        }
+      }
+    },
+    {
+      "id": "continue",
+      "name": "进入亮度挑战",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.77949,
+        "y": 0.84953
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "disappear": "first-title.png"
+      }
+    },
+    {
+      "id": "gallery",
+      "name": "打开选关面板",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.80513,
+        "y": 0.16943
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.4058333333333333,
+          "y": 0.322,
+          "width": 0.1875,
+          "height": 0.341,
+          "min_fraction": 0.2
+        }
+      }
+    },
+    {
+      "id": "space",
+      "name": "选择不可能楼梯关",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.81398
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.4058333333333333,
+          "y": 0.322,
+          "width": 0.1875,
+          "height": 0.341,
+          "min_fraction": 0.19
+        }
+      }
+    },
+    {
+      "id": "reenter",
+      "name": "返回后再次进入详情",
+      "scene": "feed-return",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.83968
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}

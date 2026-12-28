@@ -1,0 +1,121 @@
+/*__PRODUCT_CODE__*/
+
+// Shared simulation instance. Layout and pointer coordinates use the exact same transform.
+function createSurface(target, edition, adapter) {
+  const ctx=target.getContext('2d');
+  const pointers=new Map();
+  let width=1, height=1, density=1, bounds=null, mode=null, raf=null;
+  let paused=true, last=null, ready=false, dirty=false, idle=true;
+  let lastBuzz=-500;
+  const now=()=>performance.now();
+  const host={
+    ctx, platform:adapter.platform, dpr:1, feed:adapter.platform==='mobile',
+    get font(){return adapter.font||'sans-serif'},
+    now, invalidate, detail:()=>adapter.open(),
+    canvas(w=1,h=1) {
+      const layer=adapter.canvas();
+      layer.width=Math.max(1,Math.round(w));layer.height=Math.max(1,Math.round(h));
+      return layer;
+    },
+    get(key,fallback=null) {
+      try {
+        const raw=adapter.read(edition.id+'.'+key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch(e){console.warn('未能恢复本机记录',String(e));return fallback;}
+    },
+    set(key,value) {
+      try {adapter.write(edition.id+'.'+key,JSON.stringify(value));return true;}
+      catch(e){console.warn('未能写入本机记录',String(e));return false;}
+    },
+    saveImage(){return false;},
+    share(text){return adapter.share(text);},
+    vibrate(){const t=now();if(t-lastBuzz>75){lastBuzz=t;adapter.vibrate();}}
+  };
+  const app=createApp(host);
+  function cancelAll(){
+    for (const [id,p] of pointers) app.cancel?.(p.x,p.y,id,now());
+    pointers.clear();
+    if(mode)mode.cancel();
+  }
+  function layout(w,h,dpr,rectangle,view) {
+    if (!view||!rectangle||w<=0||h<=0)return;
+    cancelAll();
+    mode=view;host.feed=mode.feed;
+    width=w;height=h;
+    density=Math.min(dpr||1,2.5,Math.sqrt(6400000/(w*h)));
+    const bw=Math.round(w*density),bh=Math.round(h*density);
+    if(target.width!==bw)target.width=bw;
+    if(target.height!==bh)target.height=bh;
+    const box=mode.place(rectangle,edition);
+    const a=box.right-box.left,b=box.bottom-box.top;
+    if(a<=0||b<=0){bounds=null;return;}
+    const scale=Math.min(1,a/(a>b?556:308),b/(a>b?298:480));
+    bounds={x:box.left,y:box.top,w:a,h:b,scale};
+    host.bleed={left:Math.max(0,box.left/scale),top:Math.max(0,box.top/scale),
+      right:Math.max(0,(w-box.right)/scale),bottom:Math.max(0,(h-box.bottom)/scale)};
+    host.dpr=density*scale;
+    app.resize(a/scale,b/scale,host.dpr);
+    last=null;invalidate();
+  }
+  function visible(on) {
+    if(paused===!on)return;
+    paused=!on;
+    if(paused) {
+      cancelAll();
+      if(raf!==null)cancelAnimationFrame(raf);
+      raf=null;last=null;
+    }
+    app.visibility?.(on);
+    if(on)invalidate();
+  }
+  function invalidate() {
+    dirty=true;
+    if(!paused&&bounds&&raf===null)raf=requestAnimationFrame(draw);
+  }
+  function draw(){
+    raf=null;
+    if(paused||!mode||!bounds)return;
+    const t=now(),dt=last===null||idle?0:Math.min(.1,Math.max(0,(t-last)/1000));
+    last=t;dirty=false;
+    const {x,y,w,h,scale}=bounds;
+    ctx.setTransform(density,0,0,density,0,0);
+    ctx.globalAlpha=1;
+    ctx.fillStyle="#f5f1e7";
+    ctx.fillRect(0,0,width+1,height+1);
+    ctx.save();
+    ctx.translate(x,y);
+    ctx.scale(scale,scale);
+    const more=app.draw(t,dt)!==false;
+    ctx.restore();
+    mode.overlay(ctx,host.font);
+    if(!ready){ ready=true;adapter.ready(); }
+    idle=!more;
+    if(more||dirty)invalidate();
+  }
+  function pointer(kind,x,y,id,stamp) {
+    if(!bounds||paused||!mode)return;
+    const t=Number.isFinite(stamp)&&stamp>0?stamp:now();
+    const p={x:(x-bounds.x)/bounds.scale,y:(y-bounds.y)/bounds.scale};
+    if(kind==='down'){
+      if(x<bounds.x||x>bounds.x+bounds.w||y<bounds.y||y>bounds.y+bounds.h)return;
+      pointers.set(id,p);
+    }else if(!pointers.has(id)){
+      if(!(kind==='move'&&host.platform==='pc'))return;
+    }else if(kind==='move')pointers.set(id,p);
+    else pointers.delete(id);
+    app[kind]?.(p.x,p.y,id,t);
+    invalidate();
+  }
+  function wheel(x,y,amount){
+    if(paused||!bounds)return;
+    app.wheel?.((x-bounds.x)/bounds.scale,(y-bounds.y)/bounds.scale,amount,now());
+    invalidate();
+  }
+  function key(name){
+    if(paused)return;
+    app.key?.(name,now());invalidate();
+  }
+  return {layout,pointer,wheel,key,visible,cancelAll,invalidate,now};
+}
+
+export {createSurface};

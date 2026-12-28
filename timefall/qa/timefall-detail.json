@@ -1,0 +1,99 @@
+{
+  "steps": [
+    {
+      "id": "open-detail",
+      "name": "打开完整体验",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "name": "沿石台连跳并收集晶石",
+      "id": "gem",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.5871794871794872,
+        "y": 0.5533175355450237
+      },
+      "gesture": {
+        "type": "hold",
+        "duration_ms": 3000
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.11025641025641025,
+          "y": 0.471563981042654,
+          "width": 0.08461538461538462,
+          "height": 0.06042654028436019,
+          "min_fraction": 0.36
+        }
+      }
+    },
+    {
+      "name": "带着晶石进入光门",
+      "id": "win",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.841025641025641,
+        "y": 0.5319905213270142
+      },
+      "gesture": {
+        "type": "hold",
+        "duration_ms": 2400
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.30256410256410254,
+          "y": 0.46800947867298576,
+          "width": 0.37435897435897436,
+          "height": 0.10545023696682465,
+          "min_fraction": 0.6
+        }
+      }
+    },
+    {
+      "name": "进入第二关",
+      "id": "next",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.5580568720379147
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.30256410256410254,
+          "y": 0.46800947867298576,
+          "width": 0.37435897435897436,
+          "height": 0.10545023696682465,
+          "min_fraction": 0.6
+        }
+      }
+    },
+    {
+      "id": "return-detail",
+      "name": "再次进入详情",
+      "scene": "feed-return",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "projectname": "反应极限",
+  "compileType": "game",
+  "setting": {
+    "es6": true
+  }
+}

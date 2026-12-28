@@ -1,0 +1,113 @@
+{
+  "steps": [
+    {
+      "id": "initial-interaction",
+      "name": "放下新食物并观察觅食提示",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.44,
+        "y": 0.58
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.426,
+          "y": 0.222,
+          "width": 0.148,
+          "height": 0.055,
+          "min_fraction": 0.024
+        }
+      }
+    },
+    {
+      "id": "open",
+      "name": "进入整页",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "id": "settings",
+      "name": "展开实验参数",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.879,
+        "y": 0.174
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "colony-panel.png",
+        "region_change": {
+          "x": 0.424,
+          "y": 0.373,
+          "width": 0.156,
+          "height": 0.22,
+          "min_fraction": 0.21
+        }
+      }
+    },
+    {
+      "id": "decay",
+      "name": "提升挥发倍率到四倍",
+      "scene": "detail",
+      "gesture": {
+        "type": "tap"
+      },
+      "canvas_point": {
+        "x": 0.817,
+        "y": 0.421
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.7862068965517242,
+          "y": 0.40764331210191085,
+          "width": 0.06551724137931035,
+          "height": 0.025477707006369428,
+          "min_fraction": 0.49
+        }
+      }
+    },
+    {
+      "id": "confirm-panel",
+      "name": "关闭实验参数",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.862,
+        "y": 0.308
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "disappear": "colony-panel.png"
+      }
+    },
+    {
+      "id": "reopen",
+      "name": "返回推荐流后再次进入整页",
+      "scene": "feed-return",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}

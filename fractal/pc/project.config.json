@@ -1,0 +1,7 @@
+{
+  "projectname": "Fractal Universe · 分形宇宙",
+  "compileType": "game",
+  "setting": {
+    "es6": true
+  }
+}

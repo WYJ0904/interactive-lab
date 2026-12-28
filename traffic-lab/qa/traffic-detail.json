@@ -1,0 +1,100 @@
+{
+  "steps": [
+    {
+      "id": "open-detail",
+      "name": "打开完整体验",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "name": "选中修路工具",
+      "id": "build",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.28974358974358977,
+        "y": 0.79739336492891
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.23846153846153847,
+          "y": 0.7701421800947867,
+          "width": 0.09487179487179487,
+          "height": 0.0533175355450237,
+          "min_fraction": 0.46
+        }
+      }
+    },
+    {
+      "name": "拖动铺设港口支路",
+      "id": "pave",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.22564102564102564,
+        "y": 0.3755924170616114
+      },
+      "gesture": {
+        "type": "drag",
+        "dx": 0,
+        "dy": 214,
+        "duration_ms": 830
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.2,
+          "y": 0.5379146919431279,
+          "width": 0.04871794871794872,
+          "height": 0.06279620853080568,
+          "min_fraction": 0.67
+        }
+      }
+    },
+    {
+      "name": "撤销支路",
+      "id": "undo",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.8743589743589744,
+        "y": 0.745260663507109
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.2,
+          "y": 0.5379146919431279,
+          "width": 0.04871794871794872,
+          "height": 0.06279620853080568,
+          "min_fraction": 0.67
+        }
+      }
+    },
+    {
+      "id": "return-detail",
+      "name": "再次进入详情",
+      "scene": "feed-return",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}

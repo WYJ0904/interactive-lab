@@ -1,0 +1,100 @@
+{
+  "steps": [
+    {
+      "id": "open-detail",
+      "name": "打开完整体验",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "name": "从零件栏拖入弹珠",
+      "id": "piece",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.12051282051282051,
+        "y": 0.7879146919431279
+      },
+      "gesture": {
+        "type": "drag",
+        "dx": 90,
+        "dy": -227,
+        "duration_ms": 830
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.31794871794871793,
+          "y": 0.5011848341232228,
+          "width": 0.0641025641025641,
+          "height": 0.030805687203791468,
+          "min_fraction": 0.47
+        }
+      }
+    },
+    {
+      "name": "切换轨迹显示",
+      "id": "trail",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.8641025641025641,
+        "y": 0.8732227488151659
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.8256410256410256,
+          "y": 0.8530805687203792,
+          "width": 0.07948717948717948,
+          "height": 0.054502369668246446,
+          "min_fraction": 0.11
+        }
+      }
+    },
+    {
+      "name": "从编辑态打开本机存档",
+      "id": "save",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.7692307692307693,
+        "y": 0.16113744075829384
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.20512820512820512,
+          "y": 0.3412322274881517,
+          "width": 0.5769230769230769,
+          "height": 0.33886255924170616,
+          "min_fraction": 0.19
+        }
+      }
+    },
+    {
+      "id": "return-detail",
+      "name": "再次进入详情",
+      "scene": "feed-return",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}

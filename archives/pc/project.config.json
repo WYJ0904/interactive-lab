@@ -1,0 +1,7 @@
+{
+  "projectname": "60 秒档案",
+  "compileType": "game",
+  "setting": {
+    "es6": true
+  }
+}

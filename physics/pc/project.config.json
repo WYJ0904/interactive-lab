@@ -1,0 +1,7 @@
+{
+  "projectname": "Physics Lab · 物理实验室",
+  "compileType": "game",
+  "setting": {
+    "es6": true
+  }
+}

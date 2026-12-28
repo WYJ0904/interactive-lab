@@ -1,0 +1,100 @@
+{
+  "steps": [
+    {
+      "id": "open-detail",
+      "name": "打开完整体验",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "name": "选择石块",
+      "id": "rocks",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.33589743589743587,
+        "y": 0.8471563981042654
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.2692307692307692,
+          "y": 0.8234597156398105,
+          "width": 0.13076923076923078,
+          "height": 0.06279620853080568,
+          "min_fraction": 0.52
+        }
+      }
+    },
+    {
+      "name": "在林地拖动摆放障碍",
+      "id": "path",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.32564102564102565,
+        "y": 0.716824644549763
+      },
+      "gesture": {
+        "type": "drag",
+        "dx": 96,
+        "dy": 0,
+        "duration_ms": 830
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.30512820512820515,
+          "y": 0.7037914691943128,
+          "width": 0.09487179487179487,
+          "height": 0.026066350710900472,
+          "min_fraction": 0.31
+        }
+      }
+    },
+    {
+      "name": "切到自然观察",
+      "id": "observe",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.4166666666666667,
+        "y": 0.7808056872037915
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.28717948717948716,
+          "y": 0.7618483412322274,
+          "width": 0.2076923076923077,
+          "height": 0.04028436018957346,
+          "min_fraction": 0.5
+        }
+      }
+    },
+    {
+      "id": "return-detail",
+      "name": "再次进入详情",
+      "scene": "feed-return",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.826
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}

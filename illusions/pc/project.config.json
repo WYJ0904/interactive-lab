@@ -1,0 +1,7 @@
+{
+  "projectname": "眼睛在骗你",
+  "compileType": "game",
+  "setting": {
+    "es6": true
+  }
+}
